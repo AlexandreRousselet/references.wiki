@@ -13,10 +13,10 @@ Here is a list of the different reference regarding my life and projects realise
 * [Le Connecteur - L’Odyssée d’Alex Rousselet](www.leconnecteur.org/entretien-lodyssee-dalex-rousselet/)
 * [Crowdfunding campaign](fr.ulule.com/atallier-fablab-moulins/)
 * La Montagne - Alexandre et Michel Rousselet à la découverte des Fablab européens:
-I)   [Departure](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-a-la-decouverte-des-fablab-europeens-et-des-balkans_12627540/#refresh)
-II)  [Ukraine ](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-a-la-decouverte-des-fablab-europeens-et-des-balkans_12638390/)
-III) [Romania, Bulgaria and Greece](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-cheminent-en-roumanie-bulgarie-et-grece_12646739/#refresh)
-IV)  [Balkans](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-decouvrent-les-fablabs-en-ex-yougoslavie_12657339)
+1. I)   [Departure](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-a-la-decouverte-des-fablab-europeens-et-des-balkans_12627540/#refresh)
+2. II)  [Ukraine ](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-a-la-decouverte-des-fablab-europeens-et-des-balkans_12638390/)
+3. III) [Romania, Bulgaria and Greece](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-cheminent-en-roumanie-bulgarie-et-grece_12646739/#refresh)
+4. IV)  [Balkans](www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-decouvrent-les-fablabs-en-ex-yougoslavie_12657339)
 
 * [Fabfoundation website](www.fablabs.io/labs/atallier)
 * [Makery - OctoberMake: La réunion IRL fait la force des fablabs Français](www.makery.info/2017/10/31/octobermake-la-reunion-irl-fait-la-force-des-fablabs-francais/)
