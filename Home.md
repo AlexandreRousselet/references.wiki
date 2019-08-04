@@ -1,11 +1,10 @@
 Here is a list of the different reference regarding my life and projects realised by some TV, web media or newspapers
 
-2012
-    
-
+### 2012
+* La Montagne - Alexandre et Clement passent le relais
 
 ### 2016
-* 
+* Aurore du Bourbonnais - Lettre à Bruxelles
 
 ### 2017:
 * Le Point - Le long de la N7 #24 : avoir 25 ans à Moulins
