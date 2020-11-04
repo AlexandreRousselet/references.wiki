@@ -7,7 +7,8 @@ www.lamontagne.fr/moulins-03000/actualites/alexandre-rousselet-et-clement-levet-
 
 
 ### 2016
-* [Aurore du Bourbonnais - Lettre à Bruxelles](www.facebook.com/vulcaeuropeanprogram/photos/a.1018188028201557/1255747647778926/?type=1&theater)
+* [Aurore du Bourbonnais - Lettre à Bruxelles]
+www.facebook.com/vulcaeuropeanprogram/photos/a.1018188028201557/1255747647778926/?type=1&theater
 
 ### 2017:
 * [Le Point - Le long de la N7 #24 : avoir 25 ans à Moulins](www.lepoint.fr/societe/le-long-de-la-n7-24-avoir-25-ans-a-moulins-30-03-2017-2115924_23.php)
