@@ -31,3 +31,6 @@ Here is a list of the different references regarding my life and projects realis
 ### 2019:
 *[ Interview - Comment rapprocher les Makers d'Europe ?](www.youtube.com/watch?v=dYl3TTr-evc)
 
+### 2020:
+* [ En Auvergne, des jeunes européens créent un lieu collaboratif au plus près de la ruralité] (https://entendeznousdansnoscampagnes.com/2020/09/02/un-projet-de-residence-europeenne-en-pleine-ruralite-a-manzat-puy-de-dome-fablab-tiers-lieux-erasmus/)
+* [ Carte Postale Tiers-lieux 5/7 : Manzat – Les Combrailles] (https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/)
