@@ -1,7 +1,8 @@
 Here is a list of the different references regarding my life and projects realised by some TV, web media or newspapers
 
 ### 2012
-* [La Montagne - Alexandre et Clement passent le relais](www.lamontagne.fr/moulins-03000/actualites/alexandre-rousselet-et-clement-levet-passent-le-relais_1248400/#refresh)
+* La Montagne - Alexandre et Clement passent le relais
+www.lamontagne.fr/moulins-03000/actualites/alexandre-rousselet-et-clement-levet-passent-le-relais_1248400/#refresh
 
 
 
