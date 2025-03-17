@@ -9,6 +9,8 @@ www.lamontagne.fr/moulins-03000/actualites/alexandre-rousselet-et-clement-levet-
 www.facebook.com/vulcaeuropeanprogram/photos/a.1018188028201557/1255747647778926/?type=1&theater
 
 ### 2017:
+* Makery : OctoberMake: la réunion IRL fait la force des fablabs français :  https://www.makery.info/2017/10/31/octobermake-la-reunion-irl-fait-la-force-des-fablabs-francais/
+
 * Le Point - Le long de la N7 #24 : avoir 25 ans à Moulins
 www.lepoint.fr/societe/le-long-de-la-n7-24-avoir-25-ans-a-moulins-30-03-2017-2115924_23.php
 
@@ -37,6 +39,8 @@ www.makery.info/2017/10/31/octobermake-la-reunion-irl-fait-la-force-des-fablabs-
 ### 2018:
 * Reconcquista - Inovação: Movimento quer criar Erasmus para fablabs](www.reconquista.pt/articles/inovacao-movimento-quer-criar-erasmus-para-fablabs
 
+* Usbek&Rica : Contribution texte et image de l'article "D’Auxerre à Ligugé, ces fablabs qui revivifient le territoire français " : https://usbeketrica.com/fr/article/ces-fablabs-qui-revivifient-le-territoire-panorama-d-initiatives-qui-ne-manquent-pas-d-imagination
+
 * RFFLABS - Réunion des Fablabs à Ljubljana :
 www.fablab.fr/reunion-fablabnet-a-ljubljana-slovenie/
 
@@ -48,9 +52,34 @@ www.betamachine.fr/blog/2019/03/visite-du-lab-par-latallier-de-moulins/
 * Interview - Comment rapprocher les Makers d'Europe ?
 www.youtube.com/watch?v=dYl3TTr-evc
 
+* Pitch - L'initiative VULCA
+https://youtu.be/tbin-nhiXJU?si=wsQikGtEPzDQOOP8
+
+
 ### 2020:
 * En Auvergne, des jeunes européens créent un lieu collaboratif au plus près de la ruralité :
 https://entendeznousdansnoscampagnes.com/2020/09/02/un-projet-de-residence-europeenne-en-pleine-ruralite-a-manzat-puy-de-dome-fablab-tiers-lieux-erasmus/
 
+* Ma Montagne : Un tiers lieu et une résidence internationale à Manzat (Puy-de-Dôme) : ce qu'il faut savoir sur ce projet innovant https://www.lamontagne.fr/manzat-63410/actualites/un-tiers-lieu-et-une-residence-internationale-a-manzat-puy-de-dome-ce-qu-il-faut-savoir-sur-ce-projet-innovant_13818721/
+
 * Carte Postale Tiers-lieux 5/7 : Manzat – Les Combrailles
 https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/
+
+
+
+### 2021 
+* Interview on EU Project called MakersXchange (Creative Europe): http://makersxchange.eu/alexandre-rousselet-vulca/
+
+### 2022
+Interview on Makery : Tour des Labs - explorateurs d'espaces du faire : 
+https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du-faire/
+
+
+### 2023 
+Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
+
+### 2024:
+Residency at Rog (Slovenia) : https://www.center-rog.si/en/residencies/alex-rousselet/
+
+### 2025 :
+- CORAL-ITN Documentary : https://youtu.be/Qh2MrJKcKJs?feature=shared
