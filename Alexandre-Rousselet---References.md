@@ -71,15 +71,15 @@ https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/
 * Interview on EU Project called MakersXchange (Creative Europe): http://makersxchange.eu/alexandre-rousselet-vulca/
 
 ### 2022
-Interview on Makery : Tour des Labs - explorateurs d'espaces du faire : 
+* Interview on Makery : Tour des Labs - explorateurs d'espaces du faire : 
 https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du-faire/
 
 
 ### 2023 
-Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
+* Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
 
 ### 2024:
-Residency at Rog (Slovenia) : https://www.center-rog.si/en/residencies/alex-rousselet/
+* Residency at Rog (Slovenia) : https://www.center-rog.si/en/residencies/alex-rousselet/
 
 ### 2025 :
-- CORAL-ITN Documentary : https://youtu.be/Qh2MrJKcKJs?feature=shared
+* CORAL-ITN Documentary : https://youtu.be/Qh2MrJKcKJs?feature=shared
