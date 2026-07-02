@@ -60,7 +60,7 @@ https://youtu.be/tbin-nhiXJU?si=wsQikGtEPzDQOOP8
 * En Auvergne, des jeunes européens créent un lieu collaboratif au plus près de la ruralité :
 https://entendeznousdansnoscampagnes.com/2020/09/02/un-projet-de-residence-europeenne-en-pleine-ruralite-a-manzat-puy-de-dome-fablab-tiers-lieux-erasmus/
 
-* Ma Montagne : Un tiers lieu et une résidence internationale à Manzat (Puy-de-Dôme) : ce qu'il faut savoir sur ce projet innovant https://www.lamontagne.fr/manzat-63410/actualites/un-tiers-lieu-et-une-residence-internationale-a-manzat-puy-de-dome-ce-qu-il-faut-savoir-sur-ce-projet-innovant_13818721/
+* La Montagne : Un tiers lieu et une résidence internationale à Manzat (Puy-de-Dôme) : ce qu'il faut savoir sur ce projet innovant https://www.lamontagne.fr/manzat-63410/actualites/un-tiers-lieu-et-une-residence-internationale-a-manzat-puy-de-dome-ce-qu-il-faut-savoir-sur-ce-projet-innovant_13818721/
 
 * Carte Postale Tiers-lieux 5/7 : Manzat – Les Combrailles
 https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/
@@ -84,6 +84,12 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 ### 2025 :
 * CORAL-ITN Documentary : https://youtu.be/Qh2MrJKcKJs?feature=shared
 
+* Mathilde Berthon, Journaliste indépendante : Connaissez vous OctoberMake : https://www.linkedin.com/posts/mathildeberchon_connaissez-vous-octobermake-cest-le-grand-ugcPost-7384489768094580737-V0vt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABNkkIcB_x8NMJdo9Tn7o9dQhXTvp1QF-QY
+
+### 2026 :
+La Montagne : Manzat : un atelier partagé pour réparer et recycler au sein des Makers des montagnes : https://www.lamontagne.fr/manzat-63410/actualites/manzat-un-atelier-partage-pour-reparer-et-recycler-au-sein-des-makers-des-montagnes_15010274/
+
+Usbek et Rika : Faisons des tutos avant d’oublier comment faire ensemble : https://usbeketrica.com/fr/article/faisons-des-tutos-avant-d-oublier-comment-faire-ensemble
 
 _____
 Activity Report 2022-2024 RFFLabs mentioning my work : 
