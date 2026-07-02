@@ -87,10 +87,10 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 * Mathilde Berthon, Journaliste indépendante : Connaissez vous OctoberMake : https://www.linkedin.com/posts/mathildeberchon_connaissez-vous-octobermake-cest-le-grand-ugcPost-7384489768094580737-V0vt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABNkkIcB_x8NMJdo9Tn7o9dQhXTvp1QF-QY
 
 ### 2026 :
-La Montagne : Manzat : un atelier partagé pour réparer et recycler au sein des Makers des montagnes : https://www.lamontagne.fr/manzat-63410/actualites/manzat-un-atelier-partage-pour-reparer-et-recycler-au-sein-des-makers-des-montagnes_15010274/
+* La Montagne : Manzat : un atelier partagé pour réparer et recycler au sein des Makers des montagnes : https://www.lamontagne.fr/manzat-63410/actualites/manzat-un-atelier-partage-pour-reparer-et-recycler-au-sein-des-makers-des-montagnes_15010274/
 
-Usbek et Rika : Faisons des tutos avant d’oublier comment faire ensemble : https://usbeketrica.com/fr/article/faisons-des-tutos-avant-d-oublier-comment-faire-ensemble
+* Usbek et Rika : Faisons des tutos avant d’oublier comment faire ensemble : https://usbeketrica.com/fr/article/faisons-des-tutos-avant-d-oublier-comment-faire-ensemble
 
 _____
-Activity Report 2022-2024 RFFLabs mentioning my work : 
+* Activity Report 2022-2025 RFFLabs mentioning my work : 
 https://cloud.rfflabs.fr/index.php/s/GjcCpdRFipA84TN/download
