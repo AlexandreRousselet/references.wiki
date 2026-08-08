@@ -92,6 +92,11 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 
 * Usbek et Rika : Faisons des tutos avant d’oublier comment faire ensemble : https://usbeketrica.com/fr/article/faisons-des-tutos-avant-d-oublier-comment-faire-ensemble
 
+* Manzat : un atelier partagé pour réparer et recycler au sein des Makers des montagnes : https://www.lamontagne.fr/manzat-63410/actualites/manzat-un-atelier-partage-pour-reparer-et-recycler-au-sein-des-makers-des-montagnes_15010274/
+
+* Manzat : l'association Les Makers des montagnes s'organise avec des clubs et accueille des citoyens internationaux : https://www.lamontagne.fr/manzat-63410/loisirs/manzat-l-association-les-makers-des-montagnes-s-organise-avec-des-clubs-et-accueille-des-citoyens-internationaux_15023098/
+
+* À Manzat, Makers des Montagnes ouvre ses portes avec ateliers et défis collaboratifs innovants : https://www.lamontagne.fr/manzat-63410/loisirs/a-manzat-makers-des-montagnes-ouvre-ses-portes-avec-ateliers-et-defis-collaboratifs-innovants_15029183/
 _____
 * Activity Report 2022-2025 RFFLabs mentioning my work : 
 https://cloud.rfflabs.fr/index.php/s/GjcCpdRFipA84TN/download
