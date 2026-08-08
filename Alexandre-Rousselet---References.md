@@ -77,6 +77,7 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 
 ### 2023 
 * Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
+* approche des makerspaces fablabs collective et camilleri : https://www.linkedin.com/pulse/premi%C3%A8re-approche-des-makerspaces-fablabs-collective-et-camilleri/
 
 ### 2024:
 * Residency at Rog (Slovenia) : https://www.center-rog.si/en/residencies/alex-rousselet/
