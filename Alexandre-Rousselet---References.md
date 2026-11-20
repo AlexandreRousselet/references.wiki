@@ -69,6 +69,11 @@ https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/
 
 * MakersXchange Vulca and makers’ mobility: Interview with Alexandre Rousselet : https://www.makery.info/en/2020/12/07/vulca-et-la-mobilite-des-makers-rencontre-avec-alexandre-rousselet/
 
+### 2021
+* Visit by representatives of the Vulca : https://arhiv.fablab.hr/visit-by-representatives-of-the-vulca-european-mobility-programme/
+* A3 n°2 : https://coop.tierslieux.net/document/a3-n2-litinerance/
+
+
 ### 2022
 * Interview on Makery : Tour des Labs - explorateurs d'espaces du faire : 
 https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du-faire/
@@ -78,6 +83,7 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 ### 2023 
 * Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
 * approche des makerspaces fablabs collective et camilleri : https://www.linkedin.com/pulse/premi%C3%A8re-approche-des-makerspaces-fablabs-collective-et-camilleri/
+* Creative nomads - opportunities and challenges  : https://www.center-rog.si/en/news/invitation-to-the-event-creative-nomads-opportunities-and-challenges/
 
 ### 2024:
 * Residency at Rog (Slovenia) : https://www.center-rog.si/en/residencies/alex-rousselet/
