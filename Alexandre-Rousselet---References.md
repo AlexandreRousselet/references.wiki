@@ -29,6 +29,8 @@ www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-a-la-de
 www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-cheminent-en-roumanie-bulgarie-et-grece_12646739/
 4. IV)  Balkans: 
 www.lamontagne.fr/moulins-03000/actualites/alexandre-et-michel-rousselet-decouvrent-les-fablabs-en-ex-yougoslavie_12657339
+5. V) Italie : 
+https://www.lamontagne.fr/moulins-03000/actualites/apres-leurope-centrale-et-les-balkans-participation-a-une-concentration-italienne_12665164/
 
 * Fabfoundation website :
 www.fablabs.io/labs/atallier
@@ -65,15 +67,13 @@ https://entendeznousdansnoscampagnes.com/2020/09/02/un-projet-de-residence-europ
 * Carte Postale Tiers-lieux 5/7 : Manzat – Les Combrailles
 https://leconnecteur.org/carte-postale-tiers-lieux-5-7-manzat-les-combrailles/
 
-
-
-### 2021 
-* Interview on EU Project called MakersXchange (Creative Europe): http://makersxchange.eu/alexandre-rousselet-vulca/
+* MakersXchange Vulca and makers’ mobility: Interview with Alexandre Rousselet : https://www.makery.info/en/2020/12/07/vulca-et-la-mobilite-des-makers-rencontre-avec-alexandre-rousselet/
 
 ### 2022
 * Interview on Makery : Tour des Labs - explorateurs d'espaces du faire : 
 https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du-faire/
 
+* Doing-It-Together with the Mountain Makers of Manzat : https://www.makery.info/en/2022/08/30/faire-ensemble-a-manzat-au-coeur-des-volcans-dauvergne/
 
 ### 2023 
 * Je fabrique mon véhicule intermédiaire : https://youtu.be/8CLD05nbODI?si=oG6XBCA9cryplRaX
@@ -97,6 +97,10 @@ https://www.makery.info/2022/06/25/tour-des-labs-explorateurs-trices-despaces-du
 * Manzat : l'association Les Makers des montagnes s'organise avec des clubs et accueille des citoyens internationaux : https://www.lamontagne.fr/manzat-63410/loisirs/manzat-l-association-les-makers-des-montagnes-s-organise-avec-des-clubs-et-accueille-des-citoyens-internationaux_15023098/
 
 * À Manzat, Makers des Montagnes ouvre ses portes avec ateliers et défis collaboratifs innovants : https://www.lamontagne.fr/manzat-63410/loisirs/a-manzat-makers-des-montagnes-ouvre-ses-portes-avec-ateliers-et-defis-collaboratifs-innovants_15029183/
+
+* Fondation Michelin : Un réseau national au cœur de la culture du “faire ensemble” - https://fondation.michelin.com/un-reseau-national-au-coeur-de-la-culture-du-faire-ensemble
+
+* FabLab Zagreb : Fablab Croatie au séminaire Vulca à Cuenca: une semaine de coopération et un nouveau leadership européen : https://01portal.hr/fablab-hrvatska-na-vulca-seminaru-u-cuenci-tjedan-suradnje-i-novo-europsko-vodstvo/
 _____
 * Activity Report 2022-2025 RFFLabs mentioning my work : 
 https://cloud.rfflabs.fr/index.php/s/GjcCpdRFipA84TN/download
